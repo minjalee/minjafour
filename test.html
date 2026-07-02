@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clappr Player Google Drive</title>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clappr@latest/dist/clappr.min.js"></script>
+</head>
+<body>
+
+  <div id="player" style="display: flex; justify-content: center; margin-top: 50px;"></div>
+
+  <script>
+    var player = new Clappr.Player({
+      source: "https://docs.google.com/uc?export=download&id=1adQUZNNQy3NNnN4TGbiCiXBjkef2-RU-",
+      parentId: "#player",
+      mimeType: "video/mp4", 
+      width: 640,
+      height: 360
+    });
+  </script>
+
+</body>
+</html>
